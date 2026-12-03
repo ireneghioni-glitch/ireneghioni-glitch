@@ -22,12 +22,13 @@ I'm **methodical by training and curious by nature**, and I get a lot of energy 
 *Problem → Data → Model → Honest Evaluation.*
 
 ### 🧪 Main projects
-- **UV-Curing Predictor**
-  ML pipeline for UV photoinitiator screening. 150k+ samples, chemical features + computer vision, to predict coating conversion. This project is meant to turn weeks of lab screening into a fast in silico first pass, and I'd be thrilled to feed it with real lab data instead of the simulated data I use now (realistic on a chemical and physical level, but still simulated).
+- **UV-Curing Predictor**  
+  ML pipeline for UV photoinitiator screening. 150k+ samples, chemical features + computer vision, to predict coating conversion. This project is meant to turn weeks of lab screening into a fast in silico first pass, and I'd be thrilled to feed it with real lab
+  data instead of the simulated data I use now (realistic on a chemical and physical level, but still simulated).
   I started it as my main specialization project at BeCode's [AI & Data Science bootcamp](https://becode.org/en/job-seekers/trainings/ai-data-science), and I'm still developing it regularly.
   You can read more about it here → [badge che manda alla repository].
   I even presented it with a poster at ChemAI Amsterdam 2026! See the poster [here](https://github.com/ireneghioni-glitch/AI-UV-Curing-Showcase/blob/main/Poster_ChemAI_2026/ChemAI_UVcuring_poster.pdf).
-- **Job Search Buddy**
+- **Job Search Buddy**  
   A Python-based pipeline I'm developing to organize and streamline my job search.
   I find job seeking a long, draining and often demoralizing process: this is my way of navigating it responsibly, and a chance to explore new tools while practicing my coding skills.
   You can read more about it here → [badge che manda alla repository].
