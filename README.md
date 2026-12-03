@@ -7,7 +7,7 @@ I'm an industrial chemist by education, with a background in **R&D formulation**
 My data approach grew gradually during my years in the lab: in the chemical and materials science industry, storing the data you collect is often a real challenge.
 
 <p align="left">
-  <img src="https://datasciencedojo.com/images/blog/data-science-memes/32.jpg" width="200" alt="Data Science Meme">
+  <img src="https://datasciencedojo.com/images/blog/data-science-memes/32.jpg" width="600" alt="Data Science Meme">
 </p>
 
 This is where my desire to work as a Data Scientist in the scientific domain comes from.
