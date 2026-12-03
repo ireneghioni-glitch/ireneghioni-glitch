@@ -59,6 +59,8 @@ I want the systems we build to be fair, inclusive, and useful to real people, no
 
 <br>
 
+<br>
+
 Thanks for reading this far!
 <p align="left">
   <img src="https://media1.tenor.com/m/htVqNXpqES8AAAAC/the-office.gif" width="200" alt="Data Science Meme">
