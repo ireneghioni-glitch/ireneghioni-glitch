@@ -1,6 +1,6 @@
 ## Hi, I'm Irene! 👋
 
-> *Materials Scientist with an R&D soul, turned Data Scientist.
+> *Materials Scientist with an R&D soul, turned Data Scientist.  
 > I may acquire my data the messy way, but I won't keep them that way for long!*
 
 ### 👩🏻‍🔬 From the Lab to the Code
