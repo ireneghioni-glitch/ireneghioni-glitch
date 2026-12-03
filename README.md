@@ -4,7 +4,6 @@
 
 > *Materials Scientist with an R&D soul, turned Data Scientist.  
 > I may acquire my data the messy way, but I won't keep them that way for long!*
-<br>
 
 ### 👩🏻‍🔬 From the Lab to the Code
 I'm an industrial chemist by education, with a background in **R&D formulation** and **advanced chemical analysis**.
