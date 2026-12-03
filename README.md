@@ -57,6 +57,8 @@ I want the systems we build to be fair, inclusive, and useful to real people, no
 - 🧶🐈⬛ I crochet, and I often end up fighting over the balls of yarn with my black cat (who I'm obsessed with, by the way).
 - 💬 Open to collaborations on science + ML projects or tech ethics.
 
+<br>
+
 Thanks for reading this far!
 <p align="left">
   <img src="https://media1.tenor.com/m/htVqNXpqES8AAAAC/the-office.gif" width="200" alt="Data Science Meme">
