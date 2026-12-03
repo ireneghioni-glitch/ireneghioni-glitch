@@ -49,7 +49,8 @@ I'm **methodical by training and curious by nature**, and I get a lot of energy 
 When I close my laptop, I care deeply about **transfeminism** and **social-good tech**.
 I want the systems we build to be fair, inclusive, and useful to real people, not just accurate on a benchmark.
 
-#### A few random facts about me:
+
+### A few random facts about me:  
 - ✨ I love the feeling of finally understanding a completely new concept.
 - 🥋 I hold a black belt in jujitsu.
 - 🎵☕️ Powered by coffee and medieval rock/epic playlists.
