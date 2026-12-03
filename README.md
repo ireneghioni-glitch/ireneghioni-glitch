@@ -27,7 +27,7 @@ I'm **methodical by training and curious by nature**, and I get a lot of energy 
   data instead of the simulated data I use now (realistic on a chemical and physical level, but still simulated).  
   I started it as my main specialization project at BeCode's [AI & Data Science bootcamp](https://becode.org/en/job-seekers/trainings/ai-data-science), and I'm still developing it regularly.
   
-  You can read more about it here:
+  You can read more about it here:  
   [![Repository](https://img.shields.io/badge/UV--Curing_Predictor-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ireneghioni-glitch/AI-UV-Curing-Showcase)
   
   I even presented it with a poster at *ChemAI Amsterdam 2026*! See the poster [here](https://github.com/ireneghioni-glitch/AI-UV-Curing-Showcase/blob/main/Poster_ChemAI_2026/ChemAI_UVcuring_poster.pdf).
@@ -36,7 +36,7 @@ I'm **methodical by training and curious by nature**, and I get a lot of energy 
   A Python-based pipeline I'm developing to organize and streamline my job search.  
   I find job seeking a long, draining and often demoralizing process: this is my way of navigating it responsibly, and a chance to explore new tools while practicing my coding skills.
   
-  You can read more about it here:
+  You can read more about it here:  
   [![Repository](https://img.shields.io/badge/Job_Search_Buddy-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ireneghioni-glitch/job-search-buddy)  
 
 ### 🛠️ Tech Stack & Tools
