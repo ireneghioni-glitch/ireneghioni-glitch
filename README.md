@@ -53,12 +53,13 @@ I'm **methodical by training and curious by nature**, and I get a lot of energy 
 When I close my laptop, I care deeply about **transfeminism** and **social-good tech**.
 I want the systems we build to be fair, inclusive, and useful to real people, not just accurate on a benchmark.
 
+<br>
 
 ### A few random facts about me:  
 - ✨ I love the feeling of finally understanding a completely new concept.
 - 🥋 I hold a black belt in jujitsu.
 - 🎵☕️ Powered by coffee and medieval rock/epic playlists.
-- 🧶🐈⬛ I crochet, and I often end up fighting over the balls of yarn with my black cat (who I'm obsessed with, by the way).
+- 🧶🐈‍⬛ I crochet, and I often end up fighting over the balls of yarn with my black cat (who I'm obsessed with, by the way).
 - 💬 Open to collaborations on science + ML projects or tech ethics.
 
 <br>
