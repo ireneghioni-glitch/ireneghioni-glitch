@@ -5,7 +5,7 @@
 
 ### 👩🏻‍🔬 From the Lab to the Code
 I'm an industrial chemist by education, with a background in **R&D formulation** and **advanced chemical analysis**.
-My data approach grew gradually during my years in the lab: in the chemical and materials science industry, storing the data you collect is often a real challenge.
+My data approach grew gradually during my years in the lab: in the chemical and materials science industry, storing and documenting the proper way the data you collected in the lab is often a real challenge.
 
 <p align="center">
   <img src="https://datasciencedojo.com/images/blog/data-science-memes/32.jpg" width="400" alt="Data Science Meme">
